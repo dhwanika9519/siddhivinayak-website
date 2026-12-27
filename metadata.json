@@ -1,0 +1,6 @@
+{
+  "name": "Siddhivinayak Enterprise",
+  "description": "Industrial chemicals, dyestuffs, adhesives, water purification, and technical services website for Siddhivinayak Enterprise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
