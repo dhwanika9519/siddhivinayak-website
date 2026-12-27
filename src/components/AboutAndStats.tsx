@@ -19,7 +19,7 @@ export function AboutAndStats({ onReadMore }: AboutAndStatsProps) {
           <div className="lg:col-span-5">
             <div className="h-full min-h-[300px] overflow-hidden rounded-lg bg-[#f8f8f8] shadow-card">
               <img
-                src="/assets/images/welcome-lab.jpg"
+                src="/assets/images/feature-business.jpg"
                 alt="Chemical engineers reviewing process diagrams at Siddhivinayak Enterprise"
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover"
